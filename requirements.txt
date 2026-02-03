@@ -1,0 +1,10 @@
+groq
+speechrecognition
+pyttsx3
+pyautogui
+psutil
+pathlib
+requests
+opencv-python
+pillow
+pyaudio
